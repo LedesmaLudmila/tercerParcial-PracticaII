@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tercer Parcial - 2 cuatrimestre</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wgth@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/aura.css">
+</head>
+<body>
+
+<header>
+    <div class="holder">
+    <img src="img/logo1.jpg" width="100" alt="Aura Estética">
+    <h1>Aura Estética</h1>
+    </div>
+</header>
+
+
+<nav>
+    <div class="holder">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="novedades.html">Novedades</a></li>
+        <li><a class="activo" href="Turnos.html">Turnos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    </div>
+</nav>
+<main class="holder">
+        <section>
+
+            <div class="contenedor-formulario">
+
+                <h3>Reserva de Turnos Online - Aura</h3>
+
+            <form id="form-turnos" onsubmit="enviarFormulario(event)">
+
+              <div class="grupo-input">
+                 <label>Nombre Completo:</label>
+                   <input type="text" id="nombre-cliente" placeholder="Ej. María García" required>
+                </div>
+
+                 <div class="grupo-input">
+                   <label>Servicio Deseado:</label>
+
+                     <select id="servicio-turno" onchange="mostrarPrecio()" required>
+                        <option value="">-- Elige un tratamiento --</option>
+                        <option value="4500">Maquillaje Social($4500)</option>
+                        <option value="6000">Extensión de Pestañas  ($6000)</option>
+                        <option value="3500">Manicuría Semipermanente ($3500)</option>
+                        <option value="7500">Lifting de Pestañas y keratina ($7500)</option>
+                  </select>
+               </div>
+
+
+               <p id="precio-mostrado">
+                Selecciona un servicio para ver su valor.
+            </p>
+
+            <div class="bloque-sena">
+                 <button type="button" onclick="calcularDescuento()">
+                     ¿Querés señar con el 20%? Calcular Saldo
+                    </button>
+                     <p id="resultado-sena"></p>
+                     </div>
+
+                     <button type="submit" class="btn-enviar">
+                         Solicitar Turno Ahora
+                         </button>
+
+               </form>
+
+ 
+               <div id="mensaje-confirmacion"></div>
+             </div>
+
+            </section>
+    
+
+
+</main>
+<footer>
+    <p>Diseñado por Ledesma Ludmila - &copy;año</p>
+</footer>
+
+    <script src="js/acciones.js"></script>
+    
+</body>
+</html>
